@@ -1,0 +1,3 @@
+SELECT department, MAX(salary)
+FROM Employee
+GROUP BY department;
